@@ -1,0 +1,187 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "App icons": {
+      "files": {
+        "app-icon-light.svg": {
+          "blob": "1f2da79cbca6095b37c8d943e5d26f75",
+          "name": "app-icon-light.svg",
+          "size": 563,
+          "type": "image/svg+xml"
+        },
+        "app-icon-red.svg": {
+          "blob": "7f6c3d43f3594ad835ec8e89685c2f80",
+          "name": "app-icon-red.svg",
+          "size": 472,
+          "type": "image/svg+xml"
+        },
+        "favicon-16.svg": {
+          "blob": "826ce19d5ea4eb294daad3926c4e245a",
+          "name": "favicon-16.svg",
+          "size": 469,
+          "type": "image/svg+xml"
+        },
+        "favicon-32.svg": {
+          "blob": "e78cc19a4e02d82ee8e948b4b5038dfb",
+          "name": "favicon-32.svg",
+          "size": 471,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "App icons",
+      "order": [
+        "app-icon-red.svg",
+        "app-icon-light.svg",
+        "favicon-32.svg",
+        "favicon-16.svg"
+      ],
+      "tile": "s"
+    },
+    "Logos": {
+      "files": {
+        "lockup-horizontal-ink.svg": {
+          "blob": "97cac65634f84d1b24a2c1a08cbee245",
+          "name": "lockup-horizontal-ink.svg",
+          "size": 3994,
+          "type": "image/svg+xml"
+        },
+        "lockup-horizontal-ja.svg": {
+          "blob": "4b30893542cd276a2ab0be62024d5159",
+          "name": "lockup-horizontal-ja.svg",
+          "size": 6283,
+          "type": "image/svg+xml"
+        },
+        "lockup-horizontal-ko.svg": {
+          "blob": "6f45a7c61be458d61d6b3b8597cf59f2",
+          "name": "lockup-horizontal-ko.svg",
+          "size": 2357,
+          "type": "image/svg+xml"
+        },
+        "lockup-horizontal-on-ink.svg": {
+          "blob": "cff0da9a6a967ec32bf8ee2d4afb84c8",
+          "name": "lockup-horizontal-on-ink.svg",
+          "size": 4137,
+          "type": "image/svg+xml"
+        },
+        "lockup-horizontal-white.svg": {
+          "blob": "bad50567dcb5b7a5d94c41665b1b8617",
+          "name": "lockup-horizontal-white.svg",
+          "size": 3998,
+          "type": "image/svg+xml"
+        },
+        "lockup-horizontal.svg": {
+          "blob": "094dfcc0f3416bfceb32105c9cd3dba0",
+          "name": "lockup-horizontal.svg",
+          "size": 3962,
+          "type": "image/svg+xml"
+        },
+        "lockup-stacked-on-ink.svg": {
+          "blob": "d20e877e1c1e6b23d5c802416a15ce60",
+          "name": "lockup-stacked-on-ink.svg",
+          "size": 4065,
+          "type": "image/svg+xml"
+        },
+        "lockup-stacked.svg": {
+          "blob": "d2b291d3ce34e080ee867ba1d2091697",
+          "name": "lockup-stacked.svg",
+          "size": 3854,
+          "type": "image/svg+xml"
+        },
+        "wordmark-en.svg": {
+          "blob": "1e38df223cbf25a85bd9114e33bc6a49",
+          "name": "wordmark-en.svg",
+          "size": 3248,
+          "type": "image/svg+xml"
+        },
+        "wordmark-ja.svg": {
+          "blob": "77a01c49c929da9fade084741a433ab1",
+          "name": "wordmark-ja.svg",
+          "size": 6206,
+          "type": "image/svg+xml"
+        },
+        "wordmark-ko.svg": {
+          "blob": "77a7d641f41ab36657a71a71aae8577a",
+          "name": "wordmark-ko.svg",
+          "size": 2195,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Logos",
+      "order": [
+        "lockup-horizontal.svg",
+        "lockup-stacked.svg",
+        "lockup-horizontal-on-ink.svg",
+        "lockup-stacked-on-ink.svg",
+        "lockup-horizontal-ko.svg",
+        "lockup-horizontal-ja.svg",
+        "lockup-horizontal-ink.svg",
+        "lockup-horizontal-white.svg",
+        "wordmark-en.svg",
+        "wordmark-ko.svg",
+        "wordmark-ja.svg"
+      ],
+      "tile": "l"
+    },
+    "Marks": {
+      "files": {
+        "mark-ink.svg": {
+          "blob": "ebb96dd95c5f4b4f0ef3156b75228700",
+          "name": "mark-ink.svg",
+          "size": 429,
+          "type": "image/svg+xml"
+        },
+        "mark-paper.svg": {
+          "blob": "b26e122110c891876c724371d8cb3450",
+          "name": "mark-paper.svg",
+          "size": 483,
+          "type": "image/svg+xml"
+        },
+        "mark-red-tile.svg": {
+          "blob": "28b79f09df287f89f0d7cf5528f7a0ff",
+          "name": "mark-red-tile.svg",
+          "size": 514,
+          "type": "image/svg+xml"
+        },
+        "mark-red.svg": {
+          "blob": "878de8b445e6002630a244971d0669be",
+          "name": "mark-red.svg",
+          "size": 429,
+          "type": "image/svg+xml"
+        }
+      },
+      "name": "Marks",
+      "order": [
+        "mark-red.svg",
+        "mark-red-tile.svg",
+        "mark-ink.svg",
+        "mark-paper.svg"
+      ],
+      "tile": "m"
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-11-29T16:55:00Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": []
+  },
+  "groups": [
+    "Logos",
+    "Marks",
+    "App icons"
+  ],
+  "lastChange": {
+    "at": "2026-11-29T18:59:00Z",
+    "by": "Claude",
+    "note": "Add slogan 'Software for a better tomorrow.' to README (Essentials, Content fundamentals, Open items)",
+    "via": "claude.ai"
+  },
+  "layout": "files",
+  "libraries": [],
+  "namespace": "MiraeResearch",
+  "sections": {},
+  "title": "Mirae Research"
+}

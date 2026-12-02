@@ -1,0 +1,55 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mirae Research</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&amp;family=Noto+Sans+KR:wght@400&amp;display=swap">
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--surface); color:var(--text); font-family:var(--font-sans); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .brand { fill:var(--brand); }
+  .deep { fill:var(--text); }
+  .mid { fill:var(--text-subtle); }
+  .cut { fill:var(--on-brand); }
+  .sq { rx:var(--radius-none); }
+  .words { position:absolute; left:var(--space-6); bottom:var(--space-6); max-width:440px; }
+  .name { margin:0; font-size:88px; line-height:.95; letter-spacing:-.01em; color:var(--text); }
+  .name b { font-weight:700; }
+  .name span { font-weight:300; }
+  .tag { margin:var(--space-2) 0 0 4px; font-size:14px; line-height:20px; color:var(--text-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      brand (mirae-red) 208x240 bled off the top, the largest: the one colour the brand is known by; text (ink, paper in dark) 248x128 bled off the right; text-subtle 128x48 bled off the right. About 32% of 960x288
+  arrangement one tall red slab with two satellites; slab and deep block share a bottom line at y=232; gutters space-4
+  pattern     the mark's own motif, line then gap then node: eight on-brand bars, space-2 tall at a space-6 pitch, cut into the slab, each ending in a space-2 gap and a space-2 square node ("the node is always a square, set apart by a gap")
+  scales      sides in space-2 multiples; gutters space-4; pitch space-6; bar, gap and node space-2; corners radius-none (a square system)
+-->
+<rect class="brand sq" x="16" y="-8" width="208" height="240"/>
+<rect class="mid sq" x="352" y="40" width="136" height="48"/>
+<rect class="deep sq" x="240" y="104" width="248" height="128"/>
+<rect class="cut" x="40" y="32" width="80" height="8"/><rect class="cut" x="128" y="32" width="8" height="8"/>
+<rect class="cut" x="40" y="56" width="128" height="8"/><rect class="cut" x="176" y="56" width="8" height="8"/>
+<rect class="cut" x="40" y="80" width="56" height="8"/><rect class="cut" x="104" y="80" width="8" height="8"/>
+<rect class="cut" x="40" y="104" width="104" height="8"/><rect class="cut" x="152" y="104" width="8" height="8"/>
+<rect class="cut" x="40" y="128" width="144" height="8"/><rect class="cut" x="192" y="128" width="8" height="8"/>
+<rect class="cut" x="40" y="152" width="72" height="8"/><rect class="cut" x="120" y="152" width="8" height="8"/>
+<rect class="cut" x="40" y="176" width="120" height="8"/><rect class="cut" x="168" y="176" width="8" height="8"/>
+<rect class="cut" x="40" y="200" width="96" height="8"/><rect class="cut" x="144" y="200" width="8" height="8"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name"><b>Mirae</b><br><span>Research</span></h1>
+<p class="tag">Corporate identity 2027 · <span lang="ko">미래 리서치</span></p>
+</div>
+</div>
+</body>
+</html>
