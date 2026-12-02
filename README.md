@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/logos/lockup-horizontal.svg" alt="Mirae Research" width="400">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logos/lockup-horizontal-on-ink.svg">
+    <img src="assets/logos/lockup-horizontal.svg" alt="Mirae Research" width="400">
+  </picture>
 </p>
 
 <p align="center"><strong>Software for a better tomorrow.</strong></p>
@@ -28,9 +31,13 @@ The official brand guidelines, design tokens and logo files for **미래 리서�
 
 ### Logo files at a glance
 
-| Primary | Stacked | 국문 | 日本語 | App icon |
-| --- | --- | --- | --- | --- |
-| <img src="assets/logos/lockup-horizontal.svg" width="200" alt="Horizontal lockup"> | <img src="assets/logos/lockup-stacked.svg" width="120" alt="Stacked lockup"> | <img src="assets/logos/lockup-horizontal-ko.svg" width="160" alt="Korean lockup"> | <img src="assets/logos/lockup-horizontal-ja.svg" width="180" alt="Japanese lockup"> | <img src="assets/app-icons/app-icon-red.svg" width="64" alt="App icon"> |
+| Primary | Stacked | App icon |
+| --- | --- | --- |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/lockup-horizontal-on-ink.svg"><img src="assets/logos/lockup-horizontal.svg" width="200" alt="Horizontal lockup"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/logos/lockup-stacked-on-ink.svg"><img src="assets/logos/lockup-stacked.svg" width="120" alt="Stacked lockup"></picture> | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/app-icons/app-icon-light.svg"><img src="assets/app-icons/app-icon-red.svg" width="64" alt="App icon"></picture> |
+
+Images follow your GitHub theme: in dark mode they switch to the on-ink lockups (red tile, paper wordmark) and the light app icon, as [`guidelines/01-Logo.md`](guidelines/01-Logo.md#colourways) requires.
+
+Korean and Japanese lockups: [`lockup-horizontal-ko.svg`](assets/logos/lockup-horizontal-ko.svg) · [`lockup-horizontal-ja.svg`](assets/logos/lockup-horizontal-ja.svg). These come only in light-ground versions, so they aren't shown inline.
 
 Always use these files as supplied. Do not retype the wordmark, recolour the mark or redraw any part of it. See [`guidelines/01-Logo.md`](guidelines/01-Logo.md#misuse).
 
