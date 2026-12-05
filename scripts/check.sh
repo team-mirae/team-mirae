@@ -9,11 +9,11 @@ err() { echo "::error::$*"; fail=1; }
 echo "== Logo files match the approved masters (assets/SHA256SUMS)"
 (cd assets && shasum -a 256 -c SHA256SUMS) || err "A logo file differs from its approved master. Logo files must not be edited by hand."
 
-echo "== Every SVG asset is listed in SHA256SUMS"
+echo "== Every SVG and PNG asset is listed in SHA256SUMS"
 while IFS= read -r f; do
   rel="${f#assets/}"
   grep -q "  ${rel}\$" assets/SHA256SUMS || err "Unlisted asset: $f"
-done < <(find assets -name '*.svg' | sort)
+done < <(find assets \( -name '*.svg' -o -name '*.png' \) | sort)
 
 echo "== SVGs are well-formed XML"
 while IFS= read -r f; do

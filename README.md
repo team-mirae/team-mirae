@@ -26,6 +26,7 @@ The official brand guidelines, design tokens and logo files for **미래 리서�
 | [`assets/logos/`](assets/logos/) | Outlined SVG lockups and wordmarks (EN, 국문, 日本語) |
 | [`assets/marks/`](assets/marks/) | The pipeline mark on its own |
 | [`assets/app-icons/`](assets/app-icons/) | App icons and favicons |
+| [`assets/png/`](assets/png/) | PNG renders of every SVG at 128–2048 px |
 | [`tokens/tokens.json`](tokens/tokens.json) | Design tokens: colour, type, spacing, radius, logo rules |
 | [`components/`](components/) | Self-contained HTML previews of every rule (open in a browser) |
 
@@ -43,7 +44,7 @@ Always use these files as supplied. Do not retype the wordmark, recolour the mar
 
 ### Integrity
 
-Every logo file is pinned in [`assets/SHA256SUMS`](assets/SHA256SUMS). CI ([`scripts/check.sh`](scripts/check.sh)) fails if a logo file is altered, if an unlisted file appears, if an SVG uses a colour outside the brand palette, or if a guideline links to something that does not exist. Changes to the logo files are made only by Mirae Research.
+Every logo file (SVG and PNG) is pinned in [`assets/SHA256SUMS`](assets/SHA256SUMS). CI ([`scripts/check.sh`](scripts/check.sh)) fails if a logo file is altered, if an unlisted file appears, if an SVG uses a colour outside the brand palette, or if a guideline links to something that does not exist. Changes to the logo files are made only by Mirae Research.
 
 ---
 
