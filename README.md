@@ -23,6 +23,7 @@ The official brand guidelines, design tokens and logo files for **미래 리서�
 | [`guidelines/03-Typography.md`](guidelines/03-Typography.md) | Typefaces, weights and type scale |
 | [`guidelines/04-Layout.md`](guidelines/04-Layout.md) | Spacing, grid, corners, iconography and imagery |
 | [`guidelines/05-Applications.md`](guidelines/05-Applications.md) | Business cards, email signatures, slides, documents, web and social |
+| [`guidelines/06-Interface.md`](guidelines/06-Interface.md) | Web UI: visible options over dropdowns, tooltips on every icon |
 | [`assets/logos/`](assets/logos/) | Outlined SVG lockups and wordmarks (EN, 국문, 日本語) |
 | [`assets/marks/`](assets/marks/) | The pipeline mark on its own |
 | [`assets/app-icons/`](assets/app-icons/) | App icons and favicons |

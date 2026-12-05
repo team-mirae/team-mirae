@@ -20,7 +20,7 @@ People and agents start here, then open the section they need.
 - **Spacing and corners.** 4px base (`space-1` … `space-24`). Corners are square (`radius-none`) unless a token says otherwise.
 - **Logo rules as values.** `logo-clear-space`, `logo-min-*` tokens.
 
-Sections: **Logo** · **Colour** · **Typography** · **Layout & iconography** · **Applications**. Live examples of every rule are in Components.
+Sections: **Logo** · **Colour** · **Typography** · **Layout & iconography** · **Applications** · **Interface**. Live examples of every rule are in Components.
 
 ## Essentials
 
