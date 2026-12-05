@@ -34,6 +34,7 @@ People should never have to remember what state the app is in. The same action d
 
 - **No modes.** No edit mode, selection mode, view mode or "lock" toggle that changes what clicks and keys do. Fields are editable where they stand; row checkboxes are always there.
 - **No toggle buttons.** A button does one named thing ("Archive", "Restore"), never flips between two meanings. Where a two-way choice must be kept, name both values (`On | Off`).
+- **If a toggle is unavoidable, its label says what pressing it does**, as a full action: `Make visible`, or `Visibility (press to turn on)`. Never a bare state such as `Visible` or `Not visible`, which leaves people guessing whether it describes now or what comes next. The label and tooltip change with the state so they always describe the next press: `Make visible` becomes `Hide`.
 - **No sticky or pending input.** No sticky modifiers, no keyboard chords that wait for a second key (`g` then `i`), no vim-style modes. Holding a key (Alt to keep loading rows) is fine, because letting go ends it.
 - **No multi-step wizards.** Put the whole task on one page, so nothing done on an earlier step is hidden.
 - **When state can't be avoided** (filters, an unfinished inline confirm, loaded rows), keep it visible, in the URL, scoped to one view, and one click from cleared. It never carries over to another page by surprise.
@@ -158,6 +159,7 @@ Compact by default: 32px rows and controls, `body-small` in tables. A dense scre
 - [ ] No hamburger menu; mobile uses a bottom tab bar.
 - [ ] No modal dialogs; records open on pages with their own URL.
 - [ ] No modes, toggle buttons, switches, chords or wizards; the same action always does the same thing.
+- [ ] Any unavoidable toggle is labelled with the action it performs (`Make visible`), never a bare state (`Visible`).
 - [ ] Every icon has a tooltip on hover and focus, a visible label on touch, and an `aria-label` when icon-only.
 - [ ] Destructive actions confirm in place and name the thing.
 - [ ] Changes save automatically and show their status.
