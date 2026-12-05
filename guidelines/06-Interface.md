@@ -32,6 +32,7 @@ A dropdown or menu is acceptable only when the options can't be shown at once: a
 
 - **Desktop:** visible tabs or a sidebar. No nested menus.
 - **Mobile:** a bottom tab bar with at most five top-level sections, always visible. Deeper levels become tabs on the page itself. No hamburger menu or drawer.
+- **Account:** no avatar menu. On desktop the sidebar ends, below a hairline, with the person's name (a link to their profile), `Settings` and `Sign out` as visible items. On mobile, Settings is a bottom tab, and the Settings page holds the profile and a `Sign out` button.
 
 ## Every icon has a tooltip
 
@@ -48,6 +49,18 @@ A dropdown or menu is acceptable only when the options can't be shown at once: a
 - **Creating or editing a whole record** (an invoice, a contact) opens a dedicated page with its own URL (`/invoices/new`, `/invoices/142/edit`).
 - No modal dialogs. They hide the context people are working in and can't be linked.
 - **Saving is automatic.** Each field saves on change or blur, and a visible status says what happened: "Saving…", "Saved 12:04", or an error. There is no Save button to forget.
+
+## Validation: show the rules before they're broken
+
+- Each field shows its constraints under it before anyone types ("8+ characters · a number"), and ticks each one off live as the value meets it.
+
+```
+Password  [••••••      ]
+          ✓ 8+ characters   ✕ a number
+```
+
+- An error message is only for what a visible rule can't express ("This email is already in use"). It appears under the field and clears as soon as the problem is fixed.
+- A field that breaks a rule is not autosaved, and its status says so.
 
 ## Destructive actions: confirm in place
 
@@ -71,6 +84,25 @@ Name the thing in the question ("Delete invoice?", not "Are you sure?").
 - Filters sit in a visible bar above the table: segmented controls for status, a search field, a date range. No filter popovers in column headers.
 - Click a column header to sort; the sorted column shows its direction.
 - Figures are right-aligned with tabular numerals.
+
+## Long lists: load more, visibly
+
+- A long list shows its first batch and, at the bottom, a visible button with the counts: `Show 50 more (1,234 left)`. The total is always shown.
+- **Space** at the end of a list loads the next batch: once the page is scrolled to the bottom, Space (the browser's page-down key) loads more instead of doing nothing. The button's tooltip says so.
+- **Hold Alt (Option on Mac) while scrolling** for infinite scroll: rows keep loading as long as the modifier is held. The button's tooltip says so.
+- How many rows are loaded is part of the URL, so a reload or link shows the same rows.
+
+## Loading: layout first, then data
+
+- Controls, headers and filters render immediately and stay usable while data loads. Only the data area waits.
+- The data area shows quiet placeholder rows (`surface-sunken` bars at the size of real rows), so nothing jumps when the data arrives.
+- No full-page spinners and no blocking overlays.
+
+## Empty states: say why, offer the next step
+
+- One line that says why it's empty, specifically: "No invoices yet." or "No draft invoices in December 2026."
+- Then a visible button for the obvious next step: `New invoice`, or `Clear filters` when filters are the reason.
+- No illustrations or mascots.
 
 ## State lives in the URL
 
@@ -113,7 +145,7 @@ Compact by default: 32px rows and controls, `body-small` in tables. A dense scre
 ## Checklist
 
 - [ ] No dropdown where the options would fit on screen.
-- [ ] No action reachable only through a "⋯" menu, right-click, hover or ⌘K.
+- [ ] No action reachable only through a "⋯" menu, right-click, hover, ⌘K or a shortcut.
 - [ ] No hamburger menu; mobile uses a bottom tab bar.
 - [ ] No modal dialogs; records open on pages with their own URL.
 - [ ] Every icon has a tooltip on hover and focus, a visible label on touch, and an `aria-label` when icon-only.
@@ -121,4 +153,9 @@ Compact by default: 32px rows and controls, `body-small` in tables. A dense scre
 - [ ] Changes save automatically and show their status.
 - [ ] Feedback appears next to its cause and stays until resolved or dismissed.
 - [ ] The URL reproduces the view exactly.
+- [ ] No avatar menu; Settings and Sign out are visible.
+- [ ] Field rules are shown before typing and tick off live.
+- [ ] Long lists show totals and a `Show more` button; Space at the end and Alt+scroll load more.
+- [ ] Controls render before data; loading uses placeholder rows, not spinners.
+- [ ] Empty states say why and offer the next action.
 - [ ] Dark by default; dates `yyyy-mm-dd`, times 24-hour, weeks start Monday.
