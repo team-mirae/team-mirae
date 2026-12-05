@@ -1,6 +1,8 @@
 # Interface
 
-Rules for the web UI of our apps. They sit on top of Layout & iconography and Applications.
+Rules for the web UI of our apps. They sit on top of Layout & iconography and Applications. **superpos** (`@team-mirae/superpos`), our React/TypeScript framework, implements them; the name comes from superposition, because it shows everything at once. Write it in lowercase as one word.
+
+The idea: everything a person can do is visible on the screen. Nothing important hides behind a menu, a hover, a modal or a gesture.
 
 ## Show the options, don't bury them
 
@@ -18,25 +20,105 @@ Don't:
 [Simple (v)]
 ```
 
-- **A few exclusive options:** a segmented control. All options visible, the selected one marked (`surface-raised` fill, or `brand` for the one active control in view).
+- **A few exclusive options:** a segmented control. All options visible, the selected one marked with a `surface-raised` fill, or a `brand` fill with `on-brand` text for the one active control in view.
 - **A few independent toggles:** checkboxes or switches, all visible.
 - **Actions on an item:** visible buttons on the row or in the toolbar, not a "⋯" or right-click menu.
-- **Navigation:** visible tabs or a sidebar, not nested menus.
 - **Settings:** one page with every setting visible, grouped under headings, not panels hidden behind menus.
+- **When a row doesn't fit:** it keeps to one line and scrolls sideways, with a fade at the cut edge to show there is more. Never collapse it into a menu.
 
-A dropdown or menu is acceptable only when the options can't be shown at once: a long list (countries, time zones, accounts), a list whose length grows with the data, or a narrow mobile layout where the visible version would not fit. When you use one, make it searchable if it has more than about 10 items.
+A dropdown or menu is acceptable only when the options can't be shown at once: a long list (countries, time zones, accounts) or a list whose length grows with the data. Make it searchable if it has more than about 10 items.
+
+## Navigation
+
+- **Desktop:** visible tabs or a sidebar. No nested menus.
+- **Mobile:** a bottom tab bar with at most five top-level sections, always visible. Deeper levels become tabs on the page itself. No hamburger menu or drawer.
 
 ## Every icon has a tooltip
 
 - Every icon in the UI, whether a button, a link or a status indicator, shows a tooltip on hover and keyboard focus that says what it is or what it does.
 - Write the tooltip as a short label or action ("Copy link", "Archive", "Synced 2 minutes ago"), sentence case, no full stop. Add the keyboard shortcut if there is one ("Search · /").
 - An icon-only button also carries the same text as its accessible name (`aria-label`), so screen readers get it too.
+- **On touch devices** there is no hover, so icon buttons show their tooltip text as a visible label next to or under the icon.
 - Prefer an icon with a visible text label to an icon alone. Icon-only is for toolbars and dense rows where the meaning is conventional (close, copy, delete).
 - Icons follow Layout & iconography: 2px stroke, square caps, mitred joins, `text` or `text-muted`.
+
+## Editing: in place or on a page, never in a modal
+
+- **Small edits** happen in place: click the value, edit it, done.
+- **Creating or editing a whole record** (an invoice, a contact) opens a dedicated page with its own URL (`/invoices/new`, `/invoices/142/edit`).
+- No modal dialogs. They hide the context people are working in and can't be linked.
+- **Saving is automatic.** Each field saves on change or blur, and a visible status says what happened: "Saving…", "Saved 12:04", or an error. There is no Save button to forget.
+
+## Destructive actions: confirm in place
+
+Delete, void, revoke and similar actions ask for confirmation in place. The button turns into the question and the answer, with no dialog:
+
+```
+[Delete]   →   Delete invoice? [Yes] [No]
+```
+
+Name the thing in the question ("Delete invoice?", not "Are you sure?").
+
+## Feedback: next to the cause, and it stays
+
+- Results and errors appear where the action happened: under the field, beside the button, at the top of the table they affect.
+- They stay until they are resolved or dismissed. No toasts that vanish before they are read.
+- An error says what failed and what to do: "Couldn't send: mailbox full. Retry".
+- **The one toast:** on a first visit, if the browser's language is Korean or Japanese, a toast offers to switch language ("한국어로 보기"). It stays until accepted or dismissed, then never appears again.
+
+## Tables
+
+- Filters sit in a visible bar above the table: segmented controls for status, a search field, a date range. No filter popovers in column headers.
+- Click a column header to sort; the sorted column shows its direction.
+- Figures are right-aligned with tabular numerals.
+
+## State lives in the URL
+
+Anything that changes what you see is in the URL: the page, the open item, the selected tab, filters, sort and the choice in a segmented control. Every view can be linked, bookmarked and reloaded exactly.
+
+```
+/books/2026?tab=entries&status=draft&sort=-date
+```
+
+## Keyboard
+
+Every action is visible on screen first. Keyboard shortcuts only speed it up, and each one is shown in its control's tooltip. A command palette (⌘K / Ctrl+K) is welcome, but never the only way to reach something.
+
+## Density
+
+Compact by default: 32px rows and controls, `body-small` in tables. A dense screen leaves room for every option to stay visible.
+
+## Theme
+
+- **Apps are dark by default.** Settings offers `Dark | Light | System`. Light is used only when the person chooses it, and System follows the device. (Marketing pages and documents stay on `paper`; see Colour.)
+- Use the semantic tokens and both themes work. In dark, `brand` is a fill only: a red control carries `on-brand` text, and red is never used as text or a bare mark on `ink`.
+
+## Language
+
+- English by default. Settings offers `English | 한국어 | 日本語`.
+- Korean and Japanese visitors get the one-time toast described under Feedback.
+
+## Dates, times and numbers
+
+| | Format | Example |
+| --- | --- | --- |
+| Date | `yyyy-mm-dd` in every language | 2025-04-22 |
+| Time | 24-hour `hh:mm`, or `hh:mm:ss` where seconds matter | 01:02 · 03:04:59 |
+| Date and time | date, space, time | 2025-04-22 03:04 |
+| Day of the week | Short name, not shown in dates unless needed | Mon, Tue · 월, 화 · 月, 火 |
+| Week | Starts on Monday | |
+| Numbers | The UI language's convention | 1,234,567.89 |
+| Time zone | The browser's zone, changeable in Settings; name it wherever it could be ambiguous | 14:05 KST |
 
 ## Checklist
 
 - [ ] No dropdown where the options would fit on screen.
-- [ ] No action reachable only through a "⋯" menu or right-click.
-- [ ] Every icon has a tooltip on hover and focus.
-- [ ] Every icon-only button has an `aria-label`.
+- [ ] No action reachable only through a "⋯" menu, right-click, hover or ⌘K.
+- [ ] No hamburger menu; mobile uses a bottom tab bar.
+- [ ] No modal dialogs; records open on pages with their own URL.
+- [ ] Every icon has a tooltip on hover and focus, a visible label on touch, and an `aria-label` when icon-only.
+- [ ] Destructive actions confirm in place and name the thing.
+- [ ] Changes save automatically and show their status.
+- [ ] Feedback appears next to its cause and stays until resolved or dismissed.
+- [ ] The URL reproduces the view exactly.
+- [ ] Dark by default; dates `yyyy-mm-dd`, times 24-hour, weeks start Monday.

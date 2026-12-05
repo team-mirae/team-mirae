@@ -41,7 +41,7 @@ Sections: **Logo** · **Colour** · **Typography** · **Layout & iconography** �
 - **Square and exact.** Square corners, 1px hairlines (`line`), no drop shadows, no glows, no gradients. Depth comes from `surface-raised` and `surface-sunken`, not from blur.
 - **Weight contrast is the signature.** Bold next to light, as in the wordmark. Use it for display lines and covers, at a word break, at most once per view.
 - **The node.** A small red square can close a layout: the end of a rule, a progress marker, a bullet in a list of deliverables. It is always a square, never a dot, and always set apart by a gap.
-- **Paper, not white.** Screens use `paper`. Pure `white` is for the light app-icon tile and print stock.
+- **Paper, not white.** Light screens use `paper`. Pure `white` is for the light app-icon tile and print stock. Apps are dark by default ([Interface](06-Interface.md#theme)).
 
 ## Iconography
 
