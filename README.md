@@ -56,7 +56,7 @@ This repository is public so that the brand can be referenced and reproduced acc
 
 ## Usage Policy
 
-*Examples current as of 2 December 2026.*
+*Examples current as of 6 December 2026.*
 
 The Mirae Research name, logos, marks, wordmarks, app icons and these guidelines (together, the **Brand Assets**) may be used only as described here. In this policy, "the Company" means Mirae Research (미래 리서치).
 
@@ -98,6 +98,7 @@ Examples:
 - Claiming to be a "Mirae Research partner", "certified by Mirae Research" or "powered by Mirae Research" without a written agreement.
 - Using the Brand Assets on political, religious or advocacy material.
 - Using the Mirae Research name or a lookalike logo in a domain name, social media handle, app name or company name.
+- Selling merchandise or other products that bear the Brand Assets, such as T-shirts, mugs, stickers or phone cases, without the Company's written consent. This applies even when the logo is used unchanged.
 
 Listing Mirae Research truthfully as a past or current vendor under section 1 is not an implied association, provided the listing is accurate.
 
