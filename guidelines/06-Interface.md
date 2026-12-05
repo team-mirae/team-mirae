@@ -21,14 +21,23 @@ Don't:
 ```
 
 - **A few exclusive options:** a segmented control. All options visible, the selected one marked with a `surface-raised` fill, or a `brand` fill with `on-brand` text for the one active control in view.
-- **A few independent toggles:** checkboxes or switches, all visible.
+- **A setting with two values:** a labelled segmented control (`On | Off`, `Monthly | Yearly`) that names every value, not a switch or toggle button whose meaning depends on its current look.
 - **Actions on an item:** visible buttons on the row or in the toolbar, not a "⋯" or right-click menu.
 - **Settings:** one page with every setting visible, grouped under headings, not panels hidden behind menus.
 - **When a row doesn't fit:** it keeps to one line and scrolls sideways, with a fade at the cut edge to show there is more. Never collapse it into a menu.
 
 A dropdown or menu is acceptable only when the options can't be shown at once: a long list (countries, time zones, accounts) or a list whose length grows with the data. Make it searchable if it has more than about 10 items.
 
-## Navigation
+## Stateless: no modes to keep track of
+
+People should never have to remember what state the app is in. The same action does the same thing every time, whatever was clicked before. Keep things stateless unless state is absolutely necessary, and showing a state on screen does not make it acceptable.
+
+- **No modes.** No edit mode, selection mode, view mode or "lock" toggle that changes what clicks and keys do. Fields are editable where they stand; row checkboxes are always there.
+- **No toggle buttons.** A button does one named thing ("Archive", "Restore"), never flips between two meanings. Where a two-way choice must be kept, name both values (`On | Off`).
+- **No sticky or pending input.** No sticky modifiers, no keyboard chords that wait for a second key (`g` then `i`), no vim-style modes. Holding a key (Alt to keep loading rows) is fine, because letting go ends it.
+- **No multi-step wizards.** Put the whole task on one page, so nothing done on an earlier step is hidden.
+- **When state can't be avoided** (filters, an unfinished inline confirm, loaded rows), keep it visible, in the URL, scoped to one view, and one click from cleared. It never carries over to another page by surprise.
+
 
 - **Desktop:** visible tabs or a sidebar. No nested menus.
 - **Mobile:** a bottom tab bar with at most five top-level sections, always visible. Deeper levels become tabs on the page itself. No hamburger menu or drawer.
@@ -148,6 +157,7 @@ Compact by default: 32px rows and controls, `body-small` in tables. A dense scre
 - [ ] No action reachable only through a "⋯" menu, right-click, hover, ⌘K or a shortcut.
 - [ ] No hamburger menu; mobile uses a bottom tab bar.
 - [ ] No modal dialogs; records open on pages with their own URL.
+- [ ] No modes, toggle buttons, switches, chords or wizards; the same action always does the same thing.
 - [ ] Every icon has a tooltip on hover and focus, a visible label on touch, and an `aria-label` when icon-only.
 - [ ] Destructive actions confirm in place and name the thing.
 - [ ] Changes save automatically and show their status.
